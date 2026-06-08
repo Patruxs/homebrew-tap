@@ -9,7 +9,7 @@ class Utils < Formula
       sha256 "3f167a361db0e498c0124f4bb976a17faab5d0099baabc65ea46a764770a62ed"
     else
       url "https://github.com/Patruxs/utils/releases/download/v0.1.1/utils_v0.1.1_darwin_amd64.tar.gz"
-      sha256 "cdfe2bf8a75926e706fa8da7d9d449c6c19"
+      sha256 "cdfe2bf8a75926e706fa8da7d4e1c17577cb662147e3e68498bd7d9d449c6c19"
     end
   end
 
